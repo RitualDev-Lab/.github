@@ -58,18 +58,28 @@
 
 ---
 
-## Autonomous AI Agent Defense Suite
+## Core Flagship Hubs (Start & ⭐ Here)
+
+> Focus stars, issues, and discussions on our 4 primary open-source hubs below—satellite SDKs, IDE extensions, and package-manager taps link back here.
+
+| Hub | Focus | Distribution | Description |
+| :--- | :--- | :---: | :--- |
+| ⭐ [**`DevShelf`**](https://github.com/RitualDev-Lab/DevShelf) | **Developer Directory & MCP** | [![npm](https://img.shields.io/npm/v/@ritualdev-lab/devshelf?color=cyan)](https://www.npmjs.com/package/@ritualdev-lab/devshelf) | **655+ Zero-Paywall Tools & APIs.** Curated community catalog, CLI client, and live MCP server ([devshelf.ritualdev.in](https://devshelf.ritualdev.in/)). |
+| ⭐ [**`AgentShield`**](https://github.com/RitualDev-Lab/AgentShield) | **AI Agent Runtime Security** | [![npm](https://img.shields.io/npm/v/@ritualdev-lab/agentshield?color=00F59B)](https://www.npmjs.com/package/@ritualdev-lab/agentshield) | **Zero-Leak Secret Defense & Kernel Sandbox.** Intercepts `/proc/self/environ` dumps, token leaks, and sandbox escapes for Claude Code, Cursor, and Windsurf. |
+| ⭐ [**`MCPShelf`**](https://github.com/RitualDev-Lab/MCPShelf) | **MCP Registry & Trust Scores** | [![npm](https://img.shields.io/npm/v/@ritualdev-lab/mcpshelf?color=00D4FF)](https://mcp.ritualdev.in/) | **Audited MCP Server Directory.** 490+ servers with 5-factor security grading, capability introspection, and 1-click installs ([mcp.ritualdev.in](https://mcp.ritualdev.in/)). |
+| ⭐ [**`ctxguard`**](https://github.com/RitualDev-Lab/ctxguard) | **Context & Prompt-Cache Gateway** | [![Release](https://img.shields.io/github/v/release/RitualDev-Lab/ctxguard?color=38bdf8)](https://github.com/RitualDev-Lab/ctxguard/releases) | **70%+ Token & Cache-Read Savings.** Tree-sitter AST skeletons, KV prefix alignment proxy, secret vault & HMAC audit ledger for coding agents. |
+
+---
+
+## Satellite SDKs, Companion Gateways & Ecosystem Suite
 
 | Repository | Tech Stack | Status | Focus & Description |
 | :--- | :--- | :---: | :--- |
-| [**`AgentShield`**](https://github.com/RitualDev-Lab/AgentShield) | `TypeScript` `Node.js` `C++` | [![npm](https://img.shields.io/npm/v/@ritualdev-lab/agentshield?color=00F59B)](https://www.npmjs.com/package/@ritualdev-lab/agentshield) | **Zero-Leak Secret Defense & Kernel Sandbox.** Intercepts `/proc/self/environ` dumps, token leaks, and sandbox escapes for Claude Code, Cursor, and Windsurf. |
 | [**`setup-agentshield`**](https://github.com/RitualDev-Lab/setup-agentshield) | `GitHub Actions` `Composite` | [![Marketplace](https://img.shields.io/badge/Action-v1.0.0-blue)](https://github.com/RitualDev-Lab/setup-agentshield) | **Official GitHub Action.** Install and enforce AgentShield secret gates in CI/CD pull requests with a single workflow step. |
 | [**`agentshield-python`**](https://github.com/RitualDev-Lab/agentshield-python) | `Python` `LangChain` `CrewAI` | [![PyPI](https://img.shields.io/badge/PyPI-v0.2.1-3776AB)](https://github.com/RitualDev-Lab/agentshield-python) | **Native Python SDK.** Zero-leak redactors and sandboxed process wrappers for LangGraph, CrewAI, AutoGen, and Smolagents. |
 | [**`awesome-ai-agent-security`**](https://github.com/RitualDev-Lab/awesome-ai-agent-security) | `Curated Directory` `Markdown` | [![Awesome](https://awesome.re/badge.svg)](https://github.com/RitualDev-Lab/awesome-ai-agent-security) | **Definitive Security Taxonomy.** Curated index of agent threat models, runtime sandboxes, prompt injection defenses, and compliance benchmarks. |
 | [**`DBShield`**](https://github.com/RitualDev-Lab/DBShield) | `Go` `PostgreSQL` `Slack Bot` | ![Active](https://img.shields.io/badge/Active-v1.0.0-emerald) | **Database Guardrail Wire Proxy.** Intercepts unindexed queries, blocks destructive SQL (`DROP`/`TRUNCATE`), and routes two-man Slack approvals. |
 | [**`SkillPrism`**](https://github.com/RitualDev-Lab/SkillPrism) | `TypeScript` `Node.js` `Redis` | [![npm](https://img.shields.io/npm/v/@ritualdev-lab/skillprism?color=purple)](https://www.npmjs.com/package/@ritualdev-lab/skillprism) | **JIT Context Compactor.** Cuts AI coding agent prompt token bloat by up to 99% with progressive skill disclosure and zero cache loss. |
-| [**`DevShelf`**](https://github.com/RitualDev-Lab/DevShelf) | `TypeScript` `Static API` `MCP` | [![npm](https://img.shields.io/npm/v/@ritualdev-lab/devshelf?color=cyan)](https://www.npmjs.com/package/@ritualdev-lab/devshelf) | **Developer Tools & MCP Directory.** 634+ verified zero-paywall tools, CLI client, and live Model Context Protocol server ([devshelf.ritualdev.in](https://devshelf.ritualdev.in/)). |
-| [**`MCPShelf`**](https://github.com/RitualDev-Lab/MCPShelf) | `TypeScript` `Python` `MCP` | [![PyPI](https://img.shields.io/pypi/v/mcpshelf?color=00D4FF)](https://mcp.ritualdev.in/) | **MCP Server Registry & Stack Builder.** Audited Model Context Protocol directory, security grading, and stack generator ([mcp.ritualdev.in](https://mcp.ritualdev.in/)). |
 | [**`poly`**](https://github.com/RitualDev-Lab/poly) | `TypeScript` `Python` `MCP` | [![npm](https://img.shields.io/npm/v/@ritualdev-lab/poly?color=blue)](https://poly.ritualdev.in/) | **Polyglot Dependency Orchestrator.** Unified CLI across npm, PyPI/uv, Cargo, and Go Modules with composite lockfiles & OSV audits ([poly.ritualdev.in](https://poly.ritualdev.in/)). |
 | [**`mcp-builder-kit`**](https://github.com/RitualDev-Lab/mcp-builder-kit) | `TypeScript` `Node.js` `OpenAPI` | [![npm](https://img.shields.io/npm/v/@ritualdev-lab/mcp-builder-kit?color=amber)](https://www.npmjs.com/package/@ritualdev-lab/mcp-builder-kit) | **MCP Scaffolding & Toolkit.** Generates production-ready Model Context Protocol servers from OpenAPI specs with full validation. |
 | [**`PromptShield`**](https://github.com/RitualDev-Lab/PromptShield) | `TypeScript` `Manifest V3` `Python` | [![Website](https://img.shields.io/badge/Portal-ritualdev.in%2Fpromptshield-7C3AED)](https://ritualdev.in/promptshield/) | **In-Browser AI DLP & Prompt Firewall.** Stops credentials, source code secrets, and customer PII from leaking into ChatGPT, Claude, and Gemini. |
